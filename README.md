@@ -1,16 +1,63 @@
-# React + Vite
+🎓 Edusity - Education Landing Page UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Education Website UI** built using **React.js** and **Tailwind CSS**.  
+This project focuses on creating a clean, professional, and interactive frontend design for an educational platform.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🌐 Responsive design (mobile, tablet, desktop)
+- 🎯 Modern UI using Tailwind CSS
+- 🧭 Dynamic Navbar (changes on scroll)
+- 🎥 Hero section with background image & overlay
+- 📚 Programs section with hover effects
+- 🖼️ Campus Gallery with responsive grid layout
+- 💬 Testimonials slider (with smooth animation)
+- 📩 Contact form UI
+- 🎨 Clean and reusable component structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React.js**
+- **Tailwind CSS**
+- **Vite**
+- **JavaScript (ES6+)**
+
+## 📂 Project Structure
+
+
+src/
+│
+├── components/
+│ ├── Navbar.jsx
+│ ├── Hero.jsx
+│ ├── Programs.jsx
+│ ├── Campus.jsx
+│ ├── Testimonials.jsx
+│ ├── About.jsx
+│ └── Contact.jsx
+│
+├── assets/
+│ ├── images
+│ └── icons
+│
+└── App.jsx
+
+
+---
+
+## ⚡ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Arqam709/Edusity-frontEnd-UI.git
+Navigate into the project:
+cd Edusity-frontEnd-UI
+Install dependencies:
+npm install
+Run the development server:
+npm run dev
